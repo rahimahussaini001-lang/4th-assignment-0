@@ -1,0 +1,179 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.head{
+    width: 100%;
+    height: 700px;
+    background: url("https://i.pinimg.com/736x/e4/c5/89/e4c589850604d0bb818bb945e8bdfaf0.jpg");
+    background-repeat: none;
+    background-size: 100% 100%;
+    z-index: -1;
+}
+.head>h1{
+    font-size: 50px;
+    text-shadow: 2px 2px 0 #fff;
+    color: rgb(37, 147, 157);
+}
+.header , h1,p{
+    text-align: center;
+    color: aqua;
+}
+header{
+    text-align: center;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 49px;
+    background-color: rgb(194, 135, 241);
+    z-index: +5;
+}
+nav>ul{
+    padding: 0;
+    list-style: none;
+    background-color: rgb(192, 140, 240);
+    margin-top: 0;
+}
+nav>ul>li{
+    display: inline-block;
+    font-size: 30px;
+    border-right: solid 1px #fff;
+    position: relative;
+}
+nav>ul>li>a{
+    text-decoration: none;
+    display: block;
+    color: #fff;
+    padding: 10px 10px;
+    
+
+}
+nav ul:last-child{
+    border-right: none;
+    text-align: right;
+}
+nav ul li:hover{
+    background-color: rgb(229, 255, 0);
+}
+.mazar{
+    width: 300px;
+    height: 300px;
+   background-color: blueviolet;
+   font-size: 30px;
+   text-shadow: 2px 2px 0 rgb(176, 220, 148);
+   
+}
+.herat{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(170, 117, 219);
+    text-align: left;
+    
+   
+  
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 50px;
+    margin-left: 320px;
+    background: radial-gradient(circle at 20% 20%, #fff);
+    border-radius: 45%;
+    position: relative;
+    animation: card 8s linear 2s infinite
+
+
+}
+
+@keyframes card{
+    0% {
+        filter: blur(0 px);
+        transform: rotateX(0deg);
+        background-image: url("https://tse1.mm.bing.net/th/id/OIP.FrqsxCyk84UG_MC66KhtGAHaE7?pid=Api&P=0&h=220");
+
+    }
+    30% {
+        filter: brightness(70%);
+
+    }
+    80% {
+        filter: contrast(100%);
+
+    }
+    100%{
+        filter: saturate(0);
+        transform: rotateY(200deg);
+
+    }
+}
+.gallary{   
+    image-orientation: from-image;
+}
+/* .grid{
+    display: flex;
+    width: 400px;
+    height: 400px;
+    background-color: aquamarine;
+    background: url("https://i.pinimg.com/originals/ac/e2/f4/ace2f407506b770514a9f1f2d88e65af.jpg");
+} */
+.gallary>div{
+    width: 30%;
+    float: left;
+    box-sizing: border-box;
+    padding: 10px;
+}
+section>div>img{
+    width: 50%;
+    height: 300px;
+    display: block;
+    animation: felter 5s linear 2s infinite;
+}
+section>div>img>h3{
+    font-size: 30px;
+    color: black;
+    text-indent: 40px;
+   
+}
+@keyframes felter{
+    0% {
+        filter: blur(0 px);
+        
+
+    }
+    50% {
+        filter: brightness(70%);
+
+    }
+    80% {
+        filter: contrast(100%);
+
+    }
+    100%{
+        filter: saturate(0);
+       
+
+    }
+}
+form{
+    background-color: rgb(191, 160, 221);
+    text-align: center;
+    text-decoration: double;
+}
+.city{
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.FrqsxCyk84UG_MC66KhtGAHaE7?pid=Api&P=0&h=220");
+    width: 100%;
+    height: 200px;
+    margin: 100px;
+    padding: 40px;
+    display:  inline-block;
+    background-repeat: no-repeat;
+    background-size: 80%;
+    
+    
+
+  
+}
